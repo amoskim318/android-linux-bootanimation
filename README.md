@@ -3,11 +3,6 @@ Android Linux Boot Animation
 A Linux-inspired Android boot animation featuring a classic black terminal screen, green system messages, and Linux-style "[ OK ]" indicators.
 
 Designed for Android devices, tested on the Realme Note 50 (RMX3834).
-
-<p align="center">
-  <img src="assets/bootanimation-preview.png" width="300" alt="Android Linux Boot Animation Preview">
-</p>Features
-
 - Classic Linux terminal-inspired appearance
 - Black background with green text
 - Linux-style "[ OK ]" startup messages
@@ -61,8 +56,6 @@ Other Android devices may require different resolutions or installation paths.
 Author
 
 Amos Kimunya
-
-GitHub: "@amoskim318" (https://github.com/amoskim318)
 
 Disclaimer
 
